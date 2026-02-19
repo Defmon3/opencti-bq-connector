@@ -1,0 +1,15 @@
+# Environment
+docker/.env
+*.env
+
+# Secrets
+*.json
+!connector/requirements.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Docker volumes (if bind-mounted locally)
+data/

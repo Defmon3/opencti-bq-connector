@@ -1,0 +1,4 @@
+pycti==6.3.5
+google-cloud-bigquery==3.20.1
+pendulum==3.0.0
+loguru==0.7.2
